@@ -1,0 +1,9 @@
+# queryd has NO runtime dependencies — it is pure Python (standard library only).
+#
+# This file is intentionally (almost) empty. To run the engine, the demo, or the
+# CLI you need nothing beyond CPython 3.10+.
+#
+# Optional: install pytest if you'd rather run the test suite under pytest than
+# the bundled zero-dependency runner (`python run_tests.py`). Uncomment below.
+#
+# pytest>=7

@@ -1,0 +1,21 @@
+id,name,dept_id,salary,age,city
+1,Alice Nguyen,1,98000,34,Austin
+2,Bob Carter,1,72000,29,Austin
+3,Carla Reyes,2,65000,41,New York
+4,David Kim,2,58000,38,New York
+5,Esha Patel,3,71000,27,Chicago
+6,Frank Miller,3,49000,52,Chicago
+7,Grace Liu,1,120000,45,Austin
+8,Hassan Ali,4,88000,36,New York
+9,Ivy Thompson,4,91000,31,New York
+10,Jamal Brooks,2,53000,26,New York
+11,Kira Sato,1,105000,39,Austin
+12,Leo Martins,5,47000,23,Austin
+13,Mona Adler,5,51000,48,Austin
+14,Nate Foster,3,68000,33,Chicago
+15,Omar Haddad,4,76000,44,New York
+16,Priya Singh,1,83000,30,Austin
+17,Quinn Davis,2,60000,28,New York
+18,Rosa Gomez,5,45000,55,Austin
+19,Sam Wright,1,94000,37,Austin
+20,Tina Walsh,3,72000,42,Chicago

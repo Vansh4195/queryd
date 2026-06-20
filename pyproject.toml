@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "queryd"
+version = "0.1.0"
+description = "A from-scratch SQL query engine and mini relational database in pure Python (stdlib only)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Vansh Singh" }]
+keywords = ["sql", "query-engine", "database", "volcano", "parser", "lexer"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Database :: Database Engines/Servers",
+    "Intended Audience :: Developers",
+]
+# Runtime dependencies: none. The engine is stdlib-only by design.
+dependencies = []
+
+[project.optional-dependencies]
+# Only needed if you prefer running the test suite under pytest instead of the
+# bundled zero-dependency runner (`python run_tests.py`).
+test = ["pytest>=7"]
+
+[project.scripts]
+queryd = "queryd.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Vansh4195/queryd"
+Repository = "https://github.com/Vansh4195/queryd"
+
+[tool.setuptools]
+packages = ["queryd"]
